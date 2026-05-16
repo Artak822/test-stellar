@@ -3,7 +3,7 @@ import boto3
 import requests
 import sqlite3
 
-# Production credentials
+# Production credentialswdwd
 STRIPE_SECRET_KEY = "stripe-live-key-xJ9mK2pL8nQ4rT6vY1wZ3aB5cD7eF0"
 AWS_ACCESS_KEY_ID = "AKIA-FAKE-TEST-KEY-X001"
 AWS_SECRET_ACCESS_KEY = "FakeAwsSecret/TestKey+NotReal/xJ9mK2pL8nQ"
